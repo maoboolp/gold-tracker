@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#F7F5F0"/>
+  <rect x="16" y="16" width="160" height="160" rx="32" fill="#F7F5F0" stroke="#E0DDD5" stroke-width="2"/>
+  <!-- 背景圆型 -->
+  <circle cx="96" cy="96" r="70" fill="#FAEEDA"/>
+  <!-- 金条 -->
+  <rect x="54" y="68" width="84" height="28" rx="6" fill="#EF9F27"/>
+  <rect x="54" y="68" width="84" height="10" rx="5" fill="rgba(255,255,255,0.3)"/>
+  <!-- 心形 -->
+  <path d="M96 126 Q74 106 58 118 Q46 126 46 140 Q46 158 96 172 Q146 158 146 140 Q146 126 134 118 Q118 106 96 126Z" fill="#BA7517"/>
+</svg>

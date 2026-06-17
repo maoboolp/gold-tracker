@@ -1,0 +1,15 @@
+{
+  "settings": {
+    "targetGrams": 50,
+    "girlName": "����"
+  },
+  "records": [
+    {
+      "type": "debt",
+      "date": "2026-06-17",
+      "grams": 2,
+      "note": "������Ϣ",
+      "id": 123456
+    }
+  ]
+}

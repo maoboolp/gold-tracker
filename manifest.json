@@ -1,0 +1,17 @@
+{
+  "name": "黄金积攒账本",
+  "short_name": "黄金账本",
+  "description": "每次惹她生气就存黄金，等金价合适再买，攒够克数打手镯",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7F5F0",
+  "theme_color": "#BA7517",
+  "icons": [
+    {
+      "src": "icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
